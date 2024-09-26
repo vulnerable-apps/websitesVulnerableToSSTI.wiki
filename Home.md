@@ -21,15 +21,15 @@ Build commands:
 ```
 export DOCKER_DEFAULT_PLATFORM=linux/amd64
 
-docker build ./go/goTemplate/ -t insecureapps/vuln-ssti-go:latest
-docker build ./index/ insecureapps/vuln-ssti-index:latest
-docker build ./java/springBased/ insecureapps/vuln-ssti-java:latest
-docker build ./javascript/ insecureapps/vuln-ssti-javascript:latest
-docker build ./php/ insecureapps/vuln-ssti-php:latest
-docker build ./python/python-django/ insecureapps/vuln-ssti-python-django:latest
-docker build ./python/flaskBasedTests/ insecureapps/vuln-ssti-python-flask-based:latest
-docker build ./python/python-Tornado/ insecureapps/vuln-ssti-python-tornado:latest
-docker build ./ruby/ insecureapps/vuln-ssti-ruby:latest
+docker build -t insecureapps/vuln-ssti-go:latest ./go/goTemplate/
+docker build -t insecureapps/vuln-ssti-index:latest ./index/
+docker build -t  insecureapps/vuln-ssti-java:latest ./java/springBased/
+docker build -t insecureapps/vuln-ssti-javascript:latest ./javascript/
+docker build -t insecureapps/vuln-ssti-php:latest ./php/
+docker build -t insecureapps/vuln-ssti-python-django:latest ./python/python-django/
+docker build -t insecureapps/vuln-ssti-python-flask-based:latest ./python/flaskBasedTests/
+docker build -t insecureapps/vuln-ssti-python-tornado:latest ./python/python-Tornado/
+docker build -t insecureapps/vuln-ssti-ruby:latest ./ruby/
 ```
 
 Push commands:
